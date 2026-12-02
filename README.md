@@ -1,2 +1,2 @@
 # Star-Squad-Official-Web
-Tentang Star Squa L
+Tentang Star Squad Lubuk
